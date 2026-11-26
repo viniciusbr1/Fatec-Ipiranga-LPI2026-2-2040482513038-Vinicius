@@ -1,0 +1,12 @@
+RA;NOME;SITUACAO
+20001;Ana Souza;1
+20002;Bruno Lima;1
+20003;Carla Mendes;1
+20004;Diego Alves;2
+20005;Eduarda Santos;1
+20006;Felipe Rocha;1
+20007;Gabriela Costa;1
+20008;Henrique Martins;1
+20009;Isabela Oliveira;1
+20010;João Pereira;1
+20011;Lucas Almeida Santos;1
