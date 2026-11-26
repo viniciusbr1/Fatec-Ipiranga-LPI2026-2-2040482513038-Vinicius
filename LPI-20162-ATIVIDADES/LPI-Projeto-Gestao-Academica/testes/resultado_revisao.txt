@@ -1,0 +1,7 @@
+Testes automatizados em cópia, OpenJDK 21.0.12.1.
+Compilação, carga normal (5 disciplinas, 11 estudantes, 55 pares), boletim, exportação e saída: OK.
+Menu inválido (99 e abc), notas NaN e 11, faltas acima da carga: rejeitados.
+Reinício após lançamento: OK.
+Carga inválida, separador excedente, par duplicado e nota parcial na carga: OK.
+Primeira execução sem arquivos e listagens vazias: OK.
+Capacidade de disciplinas: 3 registros excedentes contabilizados.
