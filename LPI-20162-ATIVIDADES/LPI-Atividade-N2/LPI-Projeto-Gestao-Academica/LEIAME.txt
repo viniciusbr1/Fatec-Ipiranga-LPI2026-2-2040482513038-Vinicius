@@ -1,0 +1,22 @@
+PROJETO PRÁTICO - LINGUAGEM DE PROGRAMAÇÃO I
+Gestão Acadêmica | Instituto Qualifica Mais
+Vinicius Carvalho Sanchez - RA 2040482513038
+
+Requisitos: JDK 18 ou superior. Revisão compilada e testada com OpenJDK 21.0.12.1.
+
+Abra o terminal na pasta raiz do projeto, onde estão os três arquivos .txt.
+No Windows, para evitar problemas com acentos, use chcp 65001 antes de iniciar.
+Compile:
+  javac -encoding UTF-8 src/SistemaGestaoAcademica.java
+Execute, ainda na raiz:
+  java -cp src SistemaGestaoAcademica
+
+Os arquivos disciplinas.txt, estudantes.txt e desempenho.txt devem ficar na raiz.
+O sistema usa arquivos texto UTF-8, sem banco de dados ou bibliotecas externas.
+Para sair, escolha 0. O boletim exportado será criado na raiz.
+
+A pasta testes guarda os prints da sessão original e um exemplo de linha inválida.
+Para testar a carga inválida, use uma CÓPIA da pasta do projeto e substitua estudantes.txt
+pelo arquivo estudantes_linha_invalida.txt (renomeie a cópia para estudantes.txt).
+Para testar sem arquivos, use uma cópia sem os três arquivos .txt.
+O documento técnico está na pasta documento.

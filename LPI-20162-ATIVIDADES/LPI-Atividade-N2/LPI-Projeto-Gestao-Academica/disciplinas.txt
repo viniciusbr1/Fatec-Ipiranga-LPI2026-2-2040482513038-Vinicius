@@ -1,0 +1,6 @@
+CODIGO;NOME;CARGA_HORARIA
+101;Rotinas Administrativas;80
+102;Matemática Financeira;40
+103;Informática Aplicada;60
+104;Comunicação Empresarial;40
+105;Gestão de Pessoas;40
